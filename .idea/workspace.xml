@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c2891758-d55d-42d9-bc96-64a168d6b9d7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/cc2run.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/cc2run.py" afterDir="false" />
-    </list>
+    <list default="true" id="c2891758-d55d-42d9-bc96-64a168d6b9d7" name="Changes" comment="Initial commit, basic but works" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -67,11 +60,24 @@
       <updated>1758215760156</updated>
       <workItem from="1758215761300" duration="317000" />
       <workItem from="1758216141537" duration="963000" />
-      <workItem from="1758217342723" duration="528000" />
+      <workItem from="1758217342723" duration="807000" />
     </task>
+    <task id="LOCAL-00001" summary="Initial commit, basic but works">
+      <option name="closed" value="true" />
+      <created>1758218145634</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1758218145634</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit, basic but works" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit, basic but works" />
   </component>
 </project>
